@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ProgramacionVisual\\Semana 6\\Semana 6\\OrdenamientoMultihilo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B16FC904-1274-48C1-AAA9-09C4A0353583}|OrdenamientoMultihilo\\OrdenamientoMultihilo.csproj|d:\\programacionvisual\\semana 6\\semana 6\\ordenamientomultihilo\\ordenamientomultihilo\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B16FC904-1274-48C1-AAA9-09C4A0353583}|OrdenamientoMultihilo\\OrdenamientoMultihilo.csproj|solutionrelative:ordenamientomultihilo\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B16FC904-1274-48C1-AAA9-09C4A0353583}|OrdenamientoMultihilo\\OrdenamientoMultihilo.csproj|D:\\ProgramacionVisual\\Semana 6\\Semana 6\\OrdenamientoMultihilo\\ordenamientomultihilo\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B16FC904-1274-48C1-AAA9-09C4A0353583}|OrdenamientoMultihilo\\OrdenamientoMultihilo.csproj|solutionrelative:ordenamientomultihilo\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B16FC904-1274-48C1-AAA9-09C4A0353583}|OrdenamientoMultihilo\\OrdenamientoMultihilo.csproj|D:\\ProgramacionVisual\\Semana 6\\Semana 6\\OrdenamientoMultihilo\\ordenamientomultihilo\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B16FC904-1274-48C1-AAA9-09C4A0353583}|OrdenamientoMultihilo\\OrdenamientoMultihilo.csproj|solutionrelative:ordenamientomultihilo\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\ProgramacionVisual\\Semana 6\\Semana 6\\OrdenamientoMultihilo\\OrdenamientoMultihilo\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "OrdenamientoMultihilo\\Form1.Designer.cs",
+              "ToolTip": "D:\\ProgramacionVisual\\Semana 6\\Semana 6\\OrdenamientoMultihilo\\OrdenamientoMultihilo\\Form1.Designer.cs",
+              "RelativeToolTip": "OrdenamientoMultihilo\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T04:31:57.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\ProgramacionVisual\\Semana 6\\Semana 6\\OrdenamientoMultihilo\\OrdenamientoMultihilo\\Form1.cs",
+              "RelativeDocumentMoniker": "OrdenamientoMultihilo\\Form1.cs",
+              "ToolTip": "D:\\ProgramacionVisual\\Semana 6\\Semana 6\\OrdenamientoMultihilo\\OrdenamientoMultihilo\\Form1.cs",
+              "RelativeToolTip": "OrdenamientoMultihilo\\Form1.cs",
+              "ViewState": "AgIAAOoAAAAAAAAAAADgv/oAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T01:27:55.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\ProgramacionVisual\\Semana 6\\Semana 6\\OrdenamientoMultihilo\\OrdenamientoMultihilo\\Form1.cs",
+              "RelativeDocumentMoniker": "OrdenamientoMultihilo\\Form1.cs",
+              "ToolTip": "D:\\ProgramacionVisual\\Semana 6\\Semana 6\\OrdenamientoMultihilo\\OrdenamientoMultihilo\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "OrdenamientoMultihilo\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T00:59:18.76Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

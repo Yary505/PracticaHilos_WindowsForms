@@ -1,0 +1,22 @@
+D:\programacion-visual\Semana 6\OrdenamientoMultihilo\OrdenamientoMultihilo\bin\Debug\OrdenamientoMultihilo.exe.config
+D:\programacion-visual\Semana 6\OrdenamientoMultihilo\OrdenamientoMultihilo\bin\Debug\OrdenamientoMultihilo.exe
+D:\programacion-visual\Semana 6\OrdenamientoMultihilo\OrdenamientoMultihilo\bin\Debug\OrdenamientoMultihilo.pdb
+D:\programacion-visual\Semana 6\OrdenamientoMultihilo\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.csproj.AssemblyReference.cache
+D:\programacion-visual\Semana 6\OrdenamientoMultihilo\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.Form1.resources
+D:\programacion-visual\Semana 6\OrdenamientoMultihilo\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.Properties.Resources.resources
+D:\programacion-visual\Semana 6\OrdenamientoMultihilo\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.csproj.GenerateResource.cache
+D:\programacion-visual\Semana 6\OrdenamientoMultihilo\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.csproj.CoreCompileInputs.cache
+D:\programacion-visual\Semana 6\OrdenamientoMultihilo\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.exe
+D:\programacion-visual\Semana 6\OrdenamientoMultihilo\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.pdb
+D:\programacion-visual\Semana 6\OrdenamientoMultihilo\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.exe.config
+D:\ProgramacionVisual\Semana 6\Semana 6\OrdenamientoMultihilo\OrdenamientoMultihilo\bin\Debug\OrdenamientoMultihilo.exe.config
+D:\ProgramacionVisual\Semana 6\Semana 6\OrdenamientoMultihilo\OrdenamientoMultihilo\bin\Debug\OrdenamientoMultihilo.exe
+D:\ProgramacionVisual\Semana 6\Semana 6\OrdenamientoMultihilo\OrdenamientoMultihilo\bin\Debug\OrdenamientoMultihilo.pdb
+D:\ProgramacionVisual\Semana 6\Semana 6\OrdenamientoMultihilo\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.csproj.AssemblyReference.cache
+D:\ProgramacionVisual\Semana 6\Semana 6\OrdenamientoMultihilo\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.exe.config
+D:\ProgramacionVisual\Semana 6\Semana 6\OrdenamientoMultihilo\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.Form1.resources
+D:\ProgramacionVisual\Semana 6\Semana 6\OrdenamientoMultihilo\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.Properties.Resources.resources
+D:\ProgramacionVisual\Semana 6\Semana 6\OrdenamientoMultihilo\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.csproj.GenerateResource.cache
+D:\ProgramacionVisual\Semana 6\Semana 6\OrdenamientoMultihilo\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.csproj.CoreCompileInputs.cache
+D:\ProgramacionVisual\Semana 6\Semana 6\OrdenamientoMultihilo\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.exe
+D:\ProgramacionVisual\Semana 6\Semana 6\OrdenamientoMultihilo\OrdenamientoMultihilo\obj\Debug\OrdenamientoMultihilo.pdb
